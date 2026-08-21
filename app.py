@@ -112,7 +112,7 @@ BROWSER_HEADERS = {
 # ---------------------------------------------------------------------------
 
 RESIDENTIAL_PROXIES: List[str] = [
-    "http://viqhajod:aisg6z1gsn25@31.59.20.176:6754",
+    "socks5://zmglmvwl:puz74ldkgj3f@31.59.20.176:6754",
 ]
 
 def get_proxy_dict(proxy_url: str) -> dict:
